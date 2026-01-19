@@ -11,7 +11,7 @@ from sklearn.linear_model import LogisticRegression
 import warnings
 warnings.filterwarnings('ignore')
 
-# ========== TEXT CLEANING FUNCTION (FROM PREVIOUS CODE) ==========
+
 def clean_text(text):
     """Clean and preprocess text data"""
     if not isinstance(text, str):
@@ -34,7 +34,7 @@ def clean_text(text):
     
     return text
 
-# ========== ADVANCED FAKE NEWS DETECTOR ==========
+
 class AdvancedFakeNewsDetector:
     def __init__(self):
         self.vectorizer = TfidfVectorizer(max_features=5000, ngram_range=(1, 3))
@@ -347,4 +347,5 @@ def main():
 
 # Run if executed directly
 if __name__ == "__main__":
+
     main()
